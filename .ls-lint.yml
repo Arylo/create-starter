@@ -1,0 +1,81 @@
+ls:
+  src:
+    .ts: camelcase
+
+  src/apis:
+    .api.ts: camelcase
+
+  src/components:
+    .ts: regex:constant
+    .tsx: PascalCase
+    .test.tsx: PascalCase
+    .hook.ts: PascalCase
+    .hook.test.ts: PascalCase
+    .utils.ts: PascalCase
+    .utils.test.ts: PascalCase
+    .constant.ts: PascalCase
+    .module.css: PascalCase
+    .module.scss: PascalCase
+    '*':
+      .dir: PascalCase
+      .ts: regex:constant
+      .tsx: PascalCase
+      .test.tsx: PascalCase
+      .hook.ts: PascalCase
+      .hook.test.ts: PascalCase
+      .utils.ts: PascalCase
+      .utils.test.ts: PascalCase
+      .constant.ts: PascalCase
+      .module.css: PascalCase
+      .module.scss: PascalCase
+
+  src/constants:
+    .ts: camelCase
+
+  src/hooks:
+    .ts: regex:use[A-Z][a-zA-Z]*
+    .test.ts: regex:use[A-Z][a-zA-Z]*
+
+  src/i18n:
+    '*':
+      .dir: lowercase
+      .json: camelCase
+
+  src/pages:
+    '*':
+      .dir: PascalCase
+      .ts: regex:constant
+      .tsx: PascalCase
+      .test.tsx: PascalCase
+      .hook.ts: PascalCase
+      .hook.test.ts: PascalCase
+      .utils.ts: PascalCase
+      .utils.test.ts: PascalCase
+      .constant.ts: PascalCase
+      .module.css: PascalCase
+      .module.scss: PascalCase
+
+  src/query:
+    .ts: camelCase
+
+  src/router:
+    .ts: camelCase
+
+  src/utils:
+    .ts: camelCase
+    .test.ts: camelCase
+
+  .github:
+    .agents:
+      .agent.yml: kebab-case
+
+  docs:
+    .md: kebab-case
+    '*':
+      .dir: kebab-case
+      .md: kebab-case
+
+ignore:
+  - .git
+  - node_modules
+  - dist
